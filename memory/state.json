@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "lastUpdated": "2026-04-14T14:06:00+08:00",
+  "currentSession": {
+    "startedAt": "2026-04-14T14:00:00+08:00",
+    "topic": "初始化记忆系统"
+  },
+  "heartbeatState": {
+    "lastChecks": {
+      "email": null,
+      "calendar": null,
+      "weather": null
+    }
+  },
+  "pendingTasks": [],
+  "reminders": []
+}
